@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 
 [dependencies]
-eframe = "0.37"
+eframe = "0.38"
 ewebsock = { version = "0.8", features = ["tls"] }
 image = { version = "0.25", default-features = false, features = ["png"] }
 percent-encoding = "2"
