@@ -31,7 +31,7 @@ muda = { version = "0.21", default-features = false }
 raw-window-handle = "0.6"
 
 [target.'cfg(target_arch = "wasm32")'.dependencies]
-ehttp = "0.7"
+ehttp = "0.8"
 wasm-bindgen = "0.2"
 wasm-bindgen-futures = "0.4"
 web-sys = { version = "0.3", features = ["console", "Document", "HtmlCanvasElement", "HtmlAudioElement", "HtmlMediaElement", "KeyboardEvent", "Location", "Storage", "Window"] }
